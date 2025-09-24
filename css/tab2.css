@@ -1,0 +1,24 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+table{
+    border-collapse: collapse;
+    border-color: white;
+}
+
+th, td{
+    padding: 10px;
+
+}
+tr:nth-child(even) {
+    background-color: blue;
+    color: white;
+}
+
+tr:nth-child(odd) {
+    background-color: blueviolet;
+    color: white;
+}

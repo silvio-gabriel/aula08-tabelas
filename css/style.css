@@ -1,0 +1,35 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+th,
+td {
+    padding: 10px;
+    border: 1px black solid;
+}
+
+    table {
+    border-collapse: collapse;
+}
+
+.td-nome {
+    background-color: blue;
+    color: white;
+}
+
+.td-end {
+    background-color: brown;
+    color: white;
+}
+
+.td-sobn {
+    background-color: blueviolet;
+    color: white;
+}
+
+th:nth-child(2){
+    background-color: black;
+    color: white;
+}
